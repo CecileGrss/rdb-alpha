@@ -8,3 +8,5 @@ echo $ARR[1]
 echo $ARR[1]
 echo ${ARR[1]}
 echo ${ARR[*]}
+declare -p
+declare -p ARR
